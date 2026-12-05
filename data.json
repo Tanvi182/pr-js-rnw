@@ -1,0 +1,61 @@
+
+{
+    "products": [
+        {
+            "id": 1,
+            "title": "Wireless Headphones",
+            "description": "High-quality wireless headphones with noise cancellation and excellent sound.",
+            "price": 2500,
+            "discountPercentage": 20,
+            "category": "Electronics",
+            "rating": {
+                "rate": 4.5,
+                "count": 120
+            },
+            "stock": 25,
+            "thumbnail": "https://placehold.co/300x200?text=Headphones"
+        },
+        {
+            "id": 2,
+            "title": "Smart Watch",
+            "description": "Modern smartwatch with fitness tracking, heart rate monitoring and notifications.",
+            "price": 3500,
+            "discountPercentage": 15,
+            "category": "Accessories",
+            "rating": {
+                "rate": 4.2,
+                "count": 85
+            },
+            "stock": 18,
+            "thumbnail": "https://placehold.co/300x200?text=Smart+Watch"
+        },
+        {
+            "id": 3,
+            "title": "Running Shoes",
+            "description": "Comfortable lightweight running shoes suitable for everyday activities.",
+            "price": 1800,
+            "discountPercentage": 10,
+            "category": "Footwear",
+            "rating": {
+                "rate": 4.7,
+                "count": 200
+            },
+            "stock": 40,
+            "thumbnail": "https://placehold.co/300x200?text=Running+Shoes"
+        },
+        {
+            "id": 4,
+            "title": "Laptop Backpack",
+            "description": "Durable backpack with multiple compartments and laptop protection.",
+            "price": 1200,
+            "discountPercentage": 25,
+            "category": "Bags",
+            "rating": {
+                "rate": 4.3,
+                "count": 95
+            },
+            "stock": 12,
+            "thumbnail": "https://placehold.co/300x200?text=Backpack"
+        }
+    ]
+}
