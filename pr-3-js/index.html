@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./stylesheet.css" />
+    <title>Array Program</title>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- program-1 -->
+
+      <div class="program">
+        <div class="program-1">
+          <h2>1. Enter Colors</h2>
+
+          <label for="color1"
+            >Color 1:
+
+            <input type="text" id="color1" />
+          </label>
+          <br /><br />
+
+          <label for="color2"
+            >Color 2:
+
+            <input type="text" id="color2" />
+          </label>
+          <br /><br />
+
+          <label for="color3"
+            >Color 3:
+
+            <input type="text" id="color3" />
+          </label>
+          <br /><br />
+
+          <label for="color4"
+            >Color 4:
+
+            <input type="text" id="color4" />
+          </label>
+          <br /><br />
+
+          <button onclick="showColors()">Show Output</button>
+
+          <p id="result"></p>
+        </div>
+      </div>
+
+      <!-- program-2 -->
+
+      <div class="program">
+        <div class="program-2">
+          <h2>2. Sum of Array Elements</h2>
+
+          <label
+            >Numbers:
+
+            <input type="text" id="arrayInput" placeholder="10,20,30,40,50" />
+          </label>
+
+          <br /><br />
+
+          <button onclick="sumArray()">Calculate Sum</button>
+
+          <p id="result2"></p>
+        </div>
+      </div>
+
+      <!-- program-3 -->
+      <div class="program">
+        <div class="program-3">
+          <h2>3. Maximum & Minimum</h2>
+
+          <label
+            >Numbers:
+
+            <input type="text" id="maxMinInput" placeholder="10,50,80,2,45" />
+          </label>
+
+          <br /><br />
+
+          <button onclick="findMaxMin()">Find</button>
+
+          <p id="result3"></p>
+        </div>
+      </div>
+
+      <!-- program-4 -->
+      <div class="program">
+        <div class="program-4">
+          <h2>4. ASCII Values</h2>
+
+          <label
+            >Letters :
+
+            <input type="text" id="asciiInput" placeholder="A,B,C,D" />
+          </label>
+
+          <br /><br />
+
+          <button onclick="asciiValue()">Convert</button>
+
+          <p id="result4"></p>
+        </div>
+      </div>
+
+      <!-- Program-5 -->
+      <div class="program">
+        <h2>5. Remove Negative Values</h2>
+        <label
+          >Numbers:
+
+          <input
+            type="text"
+            id="negativeInput"
+            placeholder="-23,-20,-17,-12,-5,0,1,5"
+          />
+        </label>
+
+        <br /><br />
+
+        <button onclick="removeNegative()">Filter</button>
+
+        <div id="result5"></div>
+      </div>
+
+      <!-- Program-6 -->
+      <div class="program">
+        <h2>6. Square Elements</h2>
+
+        <label
+          >Numbers:
+
+          <input type="text" id="squareInput" placeholder="2,5,6,3,8,9" />
+        </label>
+
+        <br /><br />
+
+        <button onclick="squareArray()">Square</button>
+
+        <p id="result6"></p>
+      </div>
+
+      <!-- Program-7 -->
+      <div class="program">
+        <h2>7. Sort Array</h2>
+        <label
+          >Numbers:
+
+          <input type="text" id="sortInput" placeholder="23,20,17,12,5,0,1" />
+        </label>
+
+        <br /><br />
+
+        <button onclick="sortArray()">Sort</button>
+
+        <p id="result7"></p>
+      </div>
+      <!-- Program-8-->
+      <div class="program">
+        <h2>8. Filter Long Words</h2>
+        <label
+          >Numbers:
+
+          <input
+            type="text"
+            id="wordInput"
+            placeholder="Python,Javascript,Go,Java"
+          />
+        </label>
+
+        <br /><br />
+
+        <button onclick="filterWords()">Filter</button>
+
+        <p id="result8"></p>
+      </div>
+      <!-- Program-9 -->
+      <div class="program">
+        <h2>9. String Operations</h2>
+
+        <label
+          >String :
+
+          <input type="text" id="stringInput" />
+        </label>
+
+        <br /><br />
+
+        <button onclick="stringProgram()">Show Output</button>
+
+        <p id="result9"></p>
+      </div>
+      <!-- Program-10 -->
+      <div class="program">
+        <h2>10. Reverse Array</h2>
+
+        <label>
+          Numbers:
+
+          <input type="text" id="reverseInput" />
+        </label>
+
+        <br /><br />
+
+        <button onclick="reverseArray()">Reverse</button>
+
+        <p id="result10"></p>
+      </div>
+      <!-- Program-11-->
+      <div class="program">
+        <div class="program-11">
+          <h2>11. Search Value</h2>
+
+          <label
+            >Array:
+
+            <input type="text" id="searchArray" placeholder="10,20,30,40,50" />
+          </label>
+
+          <br /><br />
+
+          <label
+            >Array:
+
+            <input type="number" id="searchValue" placeholder="Enter value" />
+          </label>
+
+          <br /><br />
+
+          <button onclick="checkValue()">Check</button>
+
+          <div id="result11"></div>
+        </div>
+      </div>
+
+      <!-- Program-12 -->
+      <div class="program">
+        <h2>12. Character Counter</h2>
+
+        <label
+          >Array:
+
+          <input type="text" id="nameInput" placeholder="Enter Name" />
+        </label>
+
+        <br /><br />
+
+        <button onclick="showName()">Count Characters</button>
+
+        <p id="result12"></p>
+      </div>
+      <!-- Program-13 -->
+
+      <div class="program">
+        <h2>13. Replace Word</h2>
+
+        <label
+          >Array:
+
+          <textarea
+            id="replaceInput"
+            rows="5"
+            cols="30"
+            placeholder="Enter text here"
+          ></textarea>
+        </label>
+
+        <br /><br />
+
+        <button onclick="replaceWord()">Replace</button>
+
+        <p id="result13"></p>
+      </div>
+
+      <!-- Program-14 -->
+      <div class="program">
+        <h2>14. String To Array</h2>
+
+        <label
+          >Array:
+
+          <input
+            type="text"
+            id="stringArrayInput"
+            placeholder="Hire the top 1% freelance developers"
+          />
+        </label>
+
+        <br /><br />
+
+        <button onclick="stringToArray()">Convert</button>
+
+        <p id="result14"></p>
+      </div>
+
+      <!-- Program-15 -->
+      <div class="program">
+        <h2>15. Array To String</h2>
+
+        <label
+          >Array:
+
+          <input type="text" id="arrayStringInput" placeholder="5,32,Daniel" />
+        </label>
+
+        <br /><br />
+
+        <button onclick="arrayToString()">Convert</button>
+
+        <p id="result15"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
